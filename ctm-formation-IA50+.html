@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing-Page-Easy – Formation IA 50+ | Club Tiriens Maroc</title>
+  <!-- Métadonnées SEO -->
+  <meta name="description" content="Formation IA 50+ : maîtrisez l'intelligence artificielle pour booster vos compétences. Programme structuré pour cadres expérimentés, entrepreneurs et dirigeants. Club Tiriens Maroc (CTM).">
+  <meta name="keywords" content="IA, formation, intelligence artificielle, après 50 ans, compétences, productivité, CTM, Club Tiriens Maroc, outils IA, automatisation">
+  <meta name="author" content="Club Tiriens Maroc">
+  <meta name="robots" content="index, follow">
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:title" content="Formation IA 50+ – Booster vos capacités avec le CTM">
+  <meta property="og:description" content="2025 est la fenêtre stratégique. Ne laissez pas l’écart technologique vous distancer. Formation concrète pour les 50+.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.ctm.ma/formation-ia-50">
+  <meta property="og:image" content="https://via.placeholder.com/1200x630?text=CTM+IA+Formation">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Formation IA 50+ – Club Tiriens Maroc">
+  <meta name="twitter:description" content="Maîtrisez l'IA et restez compétitif. Programme adapté aux 50+.">
+  <!-- Bootstrap 5.3 + Icons + Google Fonts (style académique) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: #fafbfc;
+      color: #2c3e50;
+      line-height: 1.7;
+    }
+    h1, h2, h3, h4, .brand-font {
+      font-family: 'Merriweather', serif;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 1.8rem;
+      border-left: 6px solid #0d6efd;
+      padding-left: 1.2rem;
+      color: #1e2a3a;
+    }
+    .section-padding {
+      padding: 5rem 0;
+    }
+    .bg-soft {
+      background-color: #ffffff;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.02);
+      border-radius: 2rem;
+    }
+    .cta-primary {
+      background-color: #0d6efd;
+      border: none;
+      padding: 1rem 2.5rem;
+      font-size: 1.25rem;
+      font-weight: 600;
+      border-radius: 60px;
+      box-shadow: 0 10px 20px rgba(13, 110, 253, 0.2);
+      transition: all 0.3s ease;
+    }
+    .cta-primary:hover {
+      background-color: #0b5ed7;
+      transform: translateY(-3px);
+      box-shadow: 0 15px 30px rgba(13, 110, 253, 0.3);
+    }
+    .list-check {
+      list-style: none;
+      padding-left: 0;
+    }
+    .list-check li {
+      margin-bottom: 0.9rem;
+      display: flex;
+      align-items: flex-start;
+    }
+    .list-check li i {
+      color: #0d6efd;
+      font-size: 1.4rem;
+      margin-right: 1rem;
+      flex-shrink: 0;
+    }
+    .list-dash li i {
+      color: #5e6f8d;
+      font-size: 1.2rem;
+    }
+    .badge-ctm {
+      background-color: #1e2a3a;
+      color: #f1c40f;
+      padding: 0.4rem 1.2rem;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+    }
+    .navbar-brand img {
+      max-height: 50px;
+      width: auto;
+    }
+    .logo-placeholder {
+      background-color: #0d6efd;
+      color: white;
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      font-weight: 900;
+      margin-right: 12px;
+      box-shadow: 0 6px 12px rgba(13,110,253,0.3);
+    }
+    .footer {
+      background-color: #1e2a3a;
+      color: #dfe6ed;
+      padding: 2rem 0;
+    }
+    .footer a {
+      color: #f1c40f;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .hero-gradient {
+      background: linear-gradient(145deg, #ffffff 0%, #f1f5fe 100%);
+      border-bottom: 1px solid rgba(0,0,0,0.03);
+    }
+    .btn-outline-ctm {
+      border: 2px solid #1e2a3a;
+      color: #1e2a3a;
+      border-radius: 60px;
+      padding: 0.6rem 1.8rem;
+      font-weight: 600;
+    }
+    .btn-outline-ctm:hover {
+      background-color: #1e2a3a;
+      color: white;
+    }
+    .card-border {
+      border: none;
+      background: white;
+      border-radius: 2rem;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.02);
+    }
+  </style>
+</head>
+<body>
+
+<!-- Bandeau projet CTM -->
+<div class="bg-primary text-white text-center py-2 small">
+  <i class="bi bi-cpu me-2"></i> Dans le cadre du <strong>Club Tiriens Maroc (CTM)</strong> — Projet BOOSTER NOS CAPACITÉS et APPRENDRE LES OUTILS DE L'IA
+</div>
+
+<!-- Navigation avec logo CTM -->
+<nav class="navbar navbar-expand-lg bg-white py-3 shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <div class="logo-placeholder">CTM</div>
+      <span class="brand-font fs-4 fw-bold text-dark">Club Tiriens Maroc</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav align-items-center">
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#hero">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#probleme">Problème</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#solution">Solution</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#pourqui">Public</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-outline-ctm" href="#cta-final">Réserver</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION (1) -->
+<section id="hero" class="hero-gradient section-padding">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-8 mx-auto text-center">
+        <span class="badge-ctm mb-4 d-inline-block"><i class="bi bi-stars me-1"></i> Formation IA 50+</span>
+        <h1 class="display-4 fw-bold mb-4 lh-base">Après 50 ans, le monde accélère.<br>La question est simple : accélérez-vous avec lui ?</h1>
+        <p class="lead fs-4 text-secondary mb-5">L’intelligence artificielle transforme les métiers, la productivité et les revenus.<br><span class="fw-bold text-primary">2025 est la fenêtre stratégique. 2026 sera déjà tard.</span></p>
+        <a href="#cta-final" class="btn cta-primary btn-lg text-white"><i class="bi bi-arrow-right-circle me-2"></i>Je veux maîtriser l’IA maintenant</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2️⃣ PROBLÈME — IDENTIFICATION -->
+<section id="probleme" class="section-padding">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="bg-soft p-5">
+          <h2>2️⃣ PROBLÈME — IDENTIFICATION</h2>
+          <div class="row g-4 mt-3">
+            <div class="col-md-6">
+              <p class="fw-bold text-primary mb-3"><i class="bi bi-check-circle-fill me-2"></i>Vous avez :</p>
+              <ul class="list-check">
+                <li><i class="bi bi-check-lg"></i> 20 à 30 ans d’expérience</li>
+                <li><i class="bi bi-check-lg"></i> Une expertise solide</li>
+                <li><i class="bi bi-check-lg"></i> Une maturité décisionnelle</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <p class="fw-bold text-secondary mb-3"><i class="bi bi-exclamation-triangle me-2"></i>Mais :</p>
+              <ul class="list-check list-dash">
+                <li><i class="bi bi-dash-lg"></i> L’IA avance plus vite que prévu</li>
+                <li><i class="bi bi-dash-lg"></i> Vos concurrents s’équipent</li>
+                <li><i class="bi bi-dash-lg"></i> Vos équipes utilisent déjà ces outils</li>
+                <li><i class="bi bi-dash-lg"></i> Le marché valorise la vitesse</li>
+              </ul>
+            </div>
+          </div>
+          <div class="mt-4 p-4 bg-light rounded-4 border-start border-4 border-warning">
+            <p class="fs-5 fw-semibold mb-0"><i class="bi bi-exclamation-octagon-fill text-warning me-2"></i>Le danger n’est pas votre âge. Le danger est l’écart technologique.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3️⃣ RÉALITÉ — CHANGEMENT DE PARADIGME -->
+<section class="section-padding bg-white">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="p-5">
+          <h2>3️⃣ RÉALITÉ — CHANGEMENT DE PARADIGME</h2>
+          <p class="fs-4 fst-italic text-secondary mb-4">L’IA ne remplace pas l’expérience.<br><span class="fw-bold text-primary">Elle amplifie celui qui sait l’utiliser.</span></p>
+          <p class="fw-semibold">Aujourd’hui, une personne formée peut :</p>
+          <div class="row mt-4">
+            <div class="col-md-6">
+              <ul class="list-check">
+                <li><i class="bi bi-lightning-charge-fill text-primary"></i> Produire 5x plus vite</li>
+                <li><i class="bi bi-graph-up-arrow text-primary"></i> Analyser en minutes ce qui prenait des heures</li>
+                <li><i class="bi bi-pencil-fill text-primary"></i> Créer du contenu stratégique</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <ul class="list-check">
+                <li><i class="bi bi-robot text-primary"></i> Automatiser des tâches répétitives</li>
+                <li><i class="bi bi-bar-chart-fill text-primary"></i> Décider avec plus de données</li>
+              </ul>
+            </div>
+          </div>
+          <div class="alert alert-light border-0 bg-primary bg-opacity-10 p-4 mt-4 rounded-4">
+            <p class="mb-0 fs-5"><i class="bi bi-arrow-left-right text-primary me-2"></i><strong>Sans IA</strong>, vous travaillez dur. <strong>Avec IA</strong>, vous travaillez stratégiquement.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4️⃣ LA SOLUTION — FORMATION-IA -->
+<section id="solution" class="section-padding">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="bg-soft p-5">
+          <h2>4️⃣ LA SOLUTION — FORMATION-IA <span class="text-primary">50+</span></h2>
+          <p class="fs-5"><strong>Formation-IA 50+</strong> est un programme structuré. Ce n’est pas un cours technique, ni du gadget.</p>
+          <p class="fw-semibold mt-4">C’est un système pour :</p>
+          <div class="row">
+            <div class="col-md-6">
+              <ul class="list-check">
+                <li><i class="bi bi-check-circle-fill text-primary"></i> Comprendre les outils majeurs</li>
+                <li><i class="bi bi-check-circle-fill text-primary"></i> Les utiliser concrètement</li>
+                <li><i class="bi bi-check-circle-fill text-primary"></i> Les intégrer dans votre activité</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <ul class="list-check">
+                <li><i class="bi bi-check-circle-fill text-primary"></i> Gagner en vitesse et en clarté</li>
+                <li><i class="bi bi-check-circle-fill text-primary"></i> Repositionner votre valeur sur le marché</li>
+              </ul>
+            </div>
+          </div>
+          <p class="fw-semibold mt-4">Vous repartez avec :</p>
+          <div class="row">
+            <div class="col-md-6">
+              <ul class="list-check">
+                <li><i class="bi bi-briefcase-fill"></i> Des workflows pratiques</li>
+                <li><i class="bi bi-chat-square-text-fill"></i> Des prompts structurés</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <ul class="list-check">
+                <li><i class="bi bi-file-earmark-person-fill"></i> Des cas réels adaptés à votre profil</li>
+                <li><i class="bi bi-signpost-2-fill"></i> Une méthode claire</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5️⃣ POUR QUI ? -->
+<section id="pourqui" class="section-padding bg-white">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="p-5">
+          <h2>5️⃣ POUR QUI ?</h2>
+          <p class="fs-5 fw-semibold">Cette formation est pour vous si :</p>
+          <div class="row mt-4">
+            <div class="col-md-6">
+              <ul class="list-check">
+                <li><i class="bi bi-person-standing-dress"></i> Vous avez plus de 50 ans</li>
+                <li><i class="bi bi-eye-slash-fill"></i> Vous refusez de devenir spectateur</li>
+                <li><i class="bi bi-graph-up"></i> Vous voulez rester compétitif</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <ul class="list-check">
+                <li><i class="bi bi-people-fill"></i> Vous dirigez une équipe</li>
+                <li><i class="bi bi-briefcase-fill"></i> Vous êtes entrepreneur</li>
+                <li><i class="bi bi-award-fill"></i> Vous êtes cadre expérimenté</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6️⃣ BÉNÉFICES CONCRETS -->
+<section class="section-padding">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="bg-soft p-5">
+          <h2>6️⃣ BÉNÉFICES CONCRETS</h2>
+          <p class="fs-5">Après la formation vous aurez :</p>
+          <div class="row">
+            <div class="col-md-6">
+              <ul class="list-check">
+                <li><i class="bi bi-check2-circle text-primary"></i> Une compréhension claire de l’IA</li>
+                <li><i class="bi bi-check2-circle text-primary"></i> Une utilisation quotidienne maîtrisée</li>
+                <li><i class="bi bi-check2-circle text-primary"></i> Une réduction du temps de travail</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <ul class="list-check">
+                <li><i class="bi bi-check2-circle text-primary"></i> Une capacité décisionnelle renforcée</li>
+                <li><i class="bi bi-check2-circle text-primary"></i> Un avantage compétitif immédiat</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7️⃣ URGENCE STRATÉGIQUE -->
+<section class="section-padding bg-white">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="p-5 text-center">
+          <h2>7️⃣ URGENCE STRATÉGIQUE</h2>
+          <p class="fs-3 fw-bold text-dark">Le meilleur moment pour apprendre l’IA était hier.<br>Le second meilleur moment est maintenant.</p>
+          <div class="d-flex justify-content-center gap-3 mt-4">
+            <span class="badge bg-primary text-white p-3 fs-6">2025 : année d’avance</span>
+            <span class="badge bg-secondary text-white p-3 fs-6">2026 : année de rattrapage</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8️⃣ APPEL À L’ACTION FINAL -->
+<section id="cta-final" class="section-padding hero-gradient">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 text-center">
+        <h2 class="border-0 text-center display-6 fw-bold">8️⃣ Ne laissez pas la technologie décider pour vous.</h2>
+        <div class="mt-5 d-grid gap-4 d-sm-block">
+          <a href="#" class="btn cta-primary btn-lg text-white me-sm-3 mb-3 mb-sm-0"><i class="bi bi-calendar-check-fill me-2"></i>Je réserve ma place – Formation-IA 50+</a>
+          <a href="#" class="btn btn-outline-ctm btn-lg"><i class="bi bi-chat-dots-fill me-2"></i>IA50 en message privé</a>
+        </div>
+        <p class="mt-4 text-secondary"><i class="bi bi-info-circle me-1"></i>Ou envoyez <strong>IA50</strong> en message privé pour recevoir les détails.</p>
+        <p class="small text-muted mt-5">* Programme exclusif réservé aux membres du Club Tiriens Maroc et à leurs invités.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer avec logo et liens -->
+<footer class="footer">
+  <div class="container">
+    <div class="row gy-4 align-items-center">
+      <div class="col-md-4 text-center text-md-start">
+        <div class="d-flex align-items-center justify-content-center justify-content-md-start">
+          <div class="logo-placeholder bg-light text-primary me-2" style="background-color:#dfe6ed;">CTM</div>
+          <span class="fw-bold text-white">Club Tiriens Maroc</span>
+        </div>
+        <p class="mt-3 small opacity-75">Booster nos capacités – Apprendre les outils de l'IA</p>
+      </div>
+      <div class="col-md-4 text-center">
+        <i class="bi bi-c-circle me-1"></i> 2025 CTM. Tous droits réservés.
+      </div>
+      <div class="col-md-4 text-center text-md-end">
+        <a href="#" class="text-white me-3">Mentions légales</a>
+        <a href="#" class="text-white me-3">Contact</a>
+        <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+    <hr class="border-secondary opacity-25 my-3">
+    <p class="small text-center opacity-50 mb-0">Dans le cadre du projet « Booster nos capacités et apprendre les outils de l'IA » – Formation IA 50+ pour cadres expérimentés.</p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Pas de JavaScript supplémentaire nécessaire, tout est statique -->
+</body>
+</html>
